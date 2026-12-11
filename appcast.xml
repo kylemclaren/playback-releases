@@ -3,6 +3,23 @@
     <channel>
         <title>Playback</title>
         <item>
+            <title>0.1.0-beta.27</title>
+            <pubDate>Fri, 11 Dec 2026 23:57:24 +0200</pubDate>
+            <sparkle:version>28</sparkle:version>
+            <sparkle:shortVersionString>0.1.0-beta.27</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <enclosure url="https://github.com/kylemclaren/playback-releases/releases/download/updates/Playback-0.1.0-beta.27.zip" length="35245755" type="application/octet-stream" sparkle:edSignature="tNf6NvqRsBmKPK8BYuaTdhIf57gcG1x5jCMM6mKDoHkFMGaQS6GYp4ekEj8RIuNqHz7jYhPjLJLr5y0OQuPBCw==" />
+            <sparkle:deltas>
+                <enclosure url="https://github.com/kylemclaren/playback-releases/releases/download/updates/Playback28-27.delta" sparkle:deltaFrom="27" length="2494522" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977712" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="PZ/rhp2VB4D5pX3zAlczgcwy17hm+f418c7pdbyc2R/UNRLRZ+vXjcTVl85TklDM3dwj5lN3XuQYyqVa3zGSBQ==" />
+                <enclosure url="https://github.com/kylemclaren/playback-releases/releases/download/updates/Playback28-26.delta" sparkle:deltaFrom="26" length="3137142" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977712" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="I91RYGrJWz1WdXDv6HfQ/1q1DnjoWnCFnvIM0nraYl9KgJBL0b/Cazwqma3wxnWfE2CheX8pLimTBezwTTX4Bw==" />
+                <enclosure url="https://github.com/kylemclaren/playback-releases/releases/download/updates/Playback28-25.delta" sparkle:deltaFrom="25" length="6370302" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977712" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="8QCF1O1V3QUjn0zZQeBYlmCvayMwrcRk+t6zcS1yCxSejJRNzouJOwCTa8k/jA1jATfqlb85oGsPCzhTcrPBCA==" />
+                <enclosure url="https://github.com/kylemclaren/playback-releases/releases/download/updates/Playback28-24.delta" sparkle:deltaFrom="24" length="6377806" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977712" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="aN/2P0QWJI9aNyT+RnlOm9sH2FkATPYU85aS+e4pJgUIeYniMsAD8bJ2GMn3vsgiXk3/4udebSN53T0TRd6DDQ==" />
+                <enclosure url="https://github.com/kylemclaren/playback-releases/releases/download/updates/Playback28-23.delta" sparkle:deltaFrom="23" length="6609898" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977712" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="FsEgBzHOjhnHPlegNUfR+2pWQU0g3M/rUn/yk/+mHOtBYsloovTFniidN7kNtjNnA/trS+9uhkewPYZJBMJZBA==" />
+            </sparkle:deltas>
+        <playback:releaseDate>2026-12-11T21:54:48Z</playback:releaseDate>
+        </item>
+        <item>
             <title>0.1.0-beta.26</title>
             <pubDate>Fri, 11 Dec 2026 01:12:54 +0200</pubDate>
             <sparkle:version>27</sparkle:version>
@@ -17,7 +34,7 @@
                 <enclosure url="https://github.com/kylemclaren/playback-releases/releases/download/updates/Playback27-23.delta" sparkle:deltaFrom="23" length="5669758" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977712" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="Y3Dy8zF//3pRVzJwNCZURO5M3Mn0UtuElfprrfwsHFOQx6tv7NAlzsnqKslSDg0HthgR4a7rytq1f+NTvkTCCA==" />
                 <enclosure url="https://github.com/kylemclaren/playback-releases/releases/download/updates/Playback27-22.delta" sparkle:deltaFrom="22" length="5703750" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977712" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="GsxWDYjuyfWnw0XF33qbSIF3yJaGijRa2fOqqeuQ8ciLQmsBVHOxc7a8D8j0qZtTFsLXWs1pkKM5CUNi3j9gAA==" />
             </sparkle:deltas>
-        <playback:releaseDate>2026-12-10T23:10:40Z</playback:releaseDate>
+            <playback:releaseDate>2026-12-10T23:10:40Z</playback:releaseDate>
         </item>
         <item>
             <title>0.1.0-beta.25</title>
@@ -35,23 +52,6 @@
                 <enclosure url="https://github.com/kylemclaren/playback-releases/releases/download/updates/Playback26-21.delta" sparkle:deltaFrom="21" length="5767190" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977712" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="Doaw5CdYlBsUMhRILXopCMT+S0+rNQWGUBRPlb3dCTmkHs0lgrs9xllTKBa4aUYE6jen0hlGuptmVgeprrz0Aw==" />
             </sparkle:deltas>
             <playback:releaseDate>2026-12-10T14:49:55Z</playback:releaseDate>
-        </item>
-        <item>
-            <title>0.1.0-beta.24</title>
-            <pubDate>Thu, 10 Dec 2026 14:00:38 +0200</pubDate>
-            <sparkle:version>25</sparkle:version>
-            <sparkle:shortVersionString>0.1.0-beta.24</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <enclosure url="https://github.com/kylemclaren/playback-releases/releases/download/updates/Playback-0.1.0-beta.24.zip" length="33709954" type="application/octet-stream" sparkle:edSignature="45PKVYLbAZ0aukOWu6dNHRA6t3/cvzpx4ubNgayRybgPtWu0mllsqIwc2XiuLJQP0/49Ku2gU8h90kXzNqpFAQ==" />
-            <sparkle:deltas>
-                <enclosure url="https://github.com/kylemclaren/playback-releases/releases/download/updates/Playback25-24.delta" sparkle:deltaFrom="24" length="532350" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977712" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="4nWXTu3PQOaii/9V+p3qSm+zY5C8l6N2P+3YX4U0ZYePS/oL/25Ok3ZiznEN2hQTlpMflmdyqofMCKsShL8MBA==" />
-                <enclosure url="https://github.com/kylemclaren/playback-releases/releases/download/updates/Playback25-23.delta" sparkle:deltaFrom="23" length="4430906" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977712" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="a8vRFTM/7f1NPHrB5OP5S1vmrnBY7Jti5AnaB/uX1uFmDwukrQzM8q2RZUC0v3TH7X0FUWl8SlOg5TKhqnvcCw==" />
-                <enclosure url="https://github.com/kylemclaren/playback-releases/releases/download/updates/Playback25-22.delta" sparkle:deltaFrom="22" length="4490050" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977712" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="HiQGNhm4dKwRFv3zRGdrw7cfvkR5EOrpCrl8/vzvCo8zaeXVrywPKhm1biZQhAvODZMrEFMFd1Zlgpi6hSnDAg==" />
-                <enclosure url="https://github.com/kylemclaren/playback-releases/releases/download/updates/Playback25-21.delta" sparkle:deltaFrom="21" length="5156886" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977712" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="4zHnZwk98rOOgSttsgm+BJAyHf9wL5pk2GMq6QOkP5fj1FIcsnPm0zjgVJ1Y34909LpKSdCPMFB5dA5Dn/TMAQ==" />
-                <enclosure url="https://github.com/kylemclaren/playback-releases/releases/download/updates/Playback25-20.delta" sparkle:deltaFrom="20" length="13579334" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977712" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="Ldp77UdkzslkpFgBq6SaCI0USFRBMSv1DLH1ZZEQNoEXsHB9/TGBg/+76U0U69BhH33FqzRHkgcxvqRxLyO/Aw==" />
-            </sparkle:deltas>
-            <playback:releaseDate>2026-12-10T11:58:19Z</playback:releaseDate>
         </item>
     </channel>
 </rss>
